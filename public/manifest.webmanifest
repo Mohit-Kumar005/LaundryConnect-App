@@ -1,0 +1,16 @@
+{
+  "name": "LaundryConnect",
+  "short_name": "LaundryConnect",
+  "description": "Book trusted local laundry services with doorstep pickup and live order tracking.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#3568d4",
+  "background_color": "#f7f9fc",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

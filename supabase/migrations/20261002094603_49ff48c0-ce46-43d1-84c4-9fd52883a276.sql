@@ -1,0 +1,1 @@
+ALTER TABLE public.orders ADD COLUMN payout_settled_at timestamptz;

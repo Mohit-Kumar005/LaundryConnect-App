@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.vendor_slot_load(uuid, date) FROM anon;

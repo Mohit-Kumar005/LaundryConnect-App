@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1791175455881,
+      "tag": "0000_full_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1792058858457,
+      "tag": "0001_ensure_pgcrypto",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1792324866709,
+      "tag": "0002_order_notifications_trigger",
+      "breakpoints": true
+    }
+  ]
+}
