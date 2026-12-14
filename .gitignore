@@ -31,14 +31,57 @@ dist-ssr
 *.sln
 *.sw?
 
-# Environment variables
-.env
-.env.*
-!.env.example
 
 # Dependencies
 node_modules/
 
-# Build files
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Build output
 dist/
 build/
+.output/
+.vercel/
+.netlify/
+
+# Cache
+.cache/
+.turbo/
+.parcel-cache/
+.eslintcache
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# Testing and coverage
+coverage/
+.nyc_output/
+
+# Local development files
+.DS_Store
+Thumbs.db
+*.local
+
+# IDE settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Supabase local temporary files
+supabase/.temp/
